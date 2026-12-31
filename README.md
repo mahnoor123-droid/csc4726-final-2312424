@@ -1,8 +1,11 @@
 # csc4726-final-2312424
 
 Name: Mahnoor Abbas
+
 Registration number: 2312424
+
 Section: C
+
 N: 424
 
 ## setup.sh
