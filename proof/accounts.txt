@@ -1,0 +1,7 @@
+ali424 : ali424 sales424
+sara424 : sara424 sales424
+omar424 : omar424 hr424
+zara424 : zara424 hr424
+drwx------ 2 root root     4096 Dec 31 11:12 /srv/backups
+drwxrws--- 2 root hr424    4096 Dec 31 11:12 /srv/hr424
+drwxrws--- 2 root sales424 4096 Dec 31 11:12 /srv/sales424
