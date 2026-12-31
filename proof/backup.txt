@@ -1,0 +1,6 @@
+Usage: sudo ./backup.sh team
+/srv/nothing does not exist
+tar: Removing leading `/' from member names
+Backup saved to /srv/backups/sales424_2026-12-31.tar.gz
+srv/sales424/
+srv/sales424/target.txt
